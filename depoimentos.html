@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Depoimentos de Clientes - Chelton - Designer UI/UX</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Veja o que os clientes dizem sobre os trabalhos de Chelton, designer UI/UX especializado em Matola, Maputo. Depoimentos e avaliações de projetos reais.">
+<meta name="keywords" content="depoimentos, avaliações, UI/UX, design de interface, portfolio designer, Matola, Maputo, feedback de clientes">
+<meta name="author" content="Chelton - Designer UI/UX">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chelton-portfolio.com/depoimentos.html">
+<meta property="og:title" content="Depoimentos de Clientes - Chelton - Designer UI/UX">
+<meta property="og:description" content="Veja o que os clientes dizem sobre os trabalhos de Chelton, designer UI/UX especializado em Matola, Maputo.">
+<meta property="og:image" content="https://chelton-portfolio.com/images/testimonials-cover.jpg">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://chelton-portfolio.com/depoimentos.html">
+<meta property="twitter:title" content="Depoimentos de Clientes - Chelton - Designer UI/UX">
+<meta property="twitter:description" content="Veja o que os clientes dizem sobre os trabalhos de Chelton, designer UI/UX especializado em Matola, Maputo.">
+<meta property="twitter:image" content="https://chelton-portfolio.com/images/testimonials-cover.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+<!-- Styles and Fonts -->
+<link rel="stylesheet" href="tailwind.min.css">
+<link rel="stylesheet" href="css/lazy-loading.css">
+<link rel="stylesheet" href="css/theme-switcher.css">
+<link rel="stylesheet" href="css/mobile-menu.css">
+<!-- Fallback para CDN caso o arquivo local não esteja disponível -->
+<script>
+  if (!document.querySelector('link[href="tailwind.min.css"]').sheet) {
+    const tailwindCDN = document.createElement('script');
+    tailwindCDN.src = "https://cdn.tailwindcss.com/3.4.16";
+    document.head.appendChild(tailwindCDN);
+  }
+</script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#333333',secondary:'#1a1a1a'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+<style>
+body { 
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.testimonial-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+}
+
+.rating i {
+  color: #FFD700;
+  margin-right: 2px;
+}
+
+.testimonial-filter-btn.active {
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+}
+</style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-sm border-b border-slate-800">
+  <div class="w-full px-8 py-6 flex items-center justify-between">
+    <div class="text-2xl font-bold tracking-wider">CHELTON</div>
+    <nav class="flex items-center space-x-8 mobile-nav">
+      <a href="index.html" class="text-slate-300 hover:text-white transition-colors font-medium">HOME</a>
+      <a href="projectos.html" class="text-slate-300 hover:text-white transition-colors font-medium">PROJETOS</a>
+      <a href="index.html#contact" class="text-slate-300 hover:text-white transition-colors font-medium">CONTATO</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="min-h-[50vh] bg-black pt-32 pb-16 relative overflow-hidden">
+  <div class="container mx-auto px-8 text-center">
+    <h1 class="text-5xl md:text-6xl font-black tracking-tight mb-6 animate-on-scroll">Depoimentos</h1>
+    <p class="text-xl text-slate-300 max-w-3xl mx-auto animate-on-scroll">Veja o que meus clientes dizem sobre meu trabalho e como tenho ajudado a transformar suas ideias em experiências digitais memoráveis.</p>
+  </div>
+</section>
+
+<!-- Filtros de Depoimentos -->
+<section class="py-8 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="flex flex-wrap justify-center gap-4 mb-8">
+      <button class="testimonial-filter-btn active px-6 py-3 bg-slate-800 hover:bg-slate-700 rounded-full text-sm font-medium transition-colors" data-filter="all">Todos</button>
+      <button class="testimonial-filter-btn px-6 py-3 bg-slate-800 hover:bg-slate-700 rounded-full text-sm font-medium transition-colors" data-filter="app">Aplicativos</button>
+      <button class="testimonial-filter-btn px-6 py-3 bg-slate-800 hover:bg-slate-700 rounded-full text-sm font-medium transition-colors" data-filter="website">Websites</button>
+      <button class="testimonial-filter-btn px-6 py-3 bg-slate-800 hover:bg-slate-700 rounded-full text-sm font-medium transition-colors" data-filter="branding">Identidade Visual</button>
+      <button class="testimonial-filter-btn px-6 py-3 bg-slate-800 hover:bg-slate-700 rounded-full text-sm font-medium transition-colors" data-filter="ui">UI Design</button>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos Grid -->
+<section class="py-16 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="testimonials-grid">
+      
+      <!-- Depoimento 1 -->
+      <div class="testimonial-card bg-slate-800 rounded-xl p-8 animate-on-scroll" data-category="app">
+        <div class="rating mb-4">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+        </div>
+        <blockquote class="text-lg mb-6">
+          "O trabalho do Chelton no FinanciaMoz foi excepcional. Ele não apenas entendeu perfeitamente nossas necessidades, 
+          mas também trouxe insights valiosos que melhoraram significativamente a experiência do usuário. O resultado 
+          foi um aplicativo que nossos clientes adoram usar diariamente."
+        </blockquote>
+        <div class="flex items-center">
+          <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+            <img src="images/mobile-app.jpg" alt="João Silva" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div>
+            <p class="font-bold">João Silva</p>
+            <p class="text-slate-400 text-sm">CEO, FinanciaMoz</p>
+            <p class="text-slate-500 text-xs mt-1">Aplicativo Móvel</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Depoimento 2 -->
+      <div class="testimonial-card bg-slate-800 rounded-xl p-8 animate-on-scroll" data-category="website">
+        <div class="rating mb-4">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+        </div>
+        <blockquote class="text-lg mb-6">
+          "Contratar o Chelton para redesenhar nosso site foi uma das melhores decisões que tomamos. Ele transformou completamente nossa presença online, criando um site moderno, responsivo e fácil de navegar. Nossos clientes comentam constantemente sobre como é agradável usar nosso novo site."
+        </blockquote>
+        <div class="flex items-center">
+          <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+            <img src="images/websites.jpg" alt="Ana Martins" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div>
+            <p class="font-bold">Ana Martins</p>
+            <p class="text-slate-400 text-sm">Diretora de Marketing, TechMoz</p>
+            <p class="text-slate-500 text-xs mt-1">Website Corporativo</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Depoimento 3 -->
+      <div class="testimonial-card bg-slate-800 rounded-xl p-8 animate-on-scroll" data-category="branding">
+        <div class="rating mb-4">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-half-fill"></i>
+        </div>
+        <blockquote class="text-lg mb-6">
+          "O Chelton desenvolveu uma identidade visual incrível para nossa startup. Desde o logo até os materiais de marketing, tudo foi criado com atenção aos detalhes e alinhado com nossos valores. A nova marca nos ajudou a nos destacar no mercado e atrair novos investidores."
+        </blockquote>
+        <div class="flex items-center">
+          <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+            <img src="images/branding.jpg" alt="Pedro Nuvunga" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div>
+            <p class="font-bold">Pedro Nuvunga</p>
+            <p class="text-slate-400 text-sm">Fundador, EcoMoz</p>
+            <p class="text-slate-500 text-xs mt-1">Identidade Visual</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Depoimento 4 -->
+      <div class="testimonial-card bg-slate-800 rounded-xl p-8 animate-on-scroll" data-category="ui">
+        <div class="rating mb-4">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+        </div>
+        <blockquote class="text-lg mb-6">
+          "Trabalhamos com o Chelton no redesign da interface do nosso sistema de gestão educacional. O resultado foi uma transformação completa na experiência do usuário. A interface ficou mais intuitiva, moderna e acessível, o que reduziu significativamente o tempo de treinamento de novos usuários."
+        </blockquote>
+        <div class="flex items-center">
+          <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+            <img src="images/ui-design.jpg" alt="Carla Machava" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div>
+            <p class="font-bold">Carla Machava</p>
+            <p class="text-slate-400 text-sm">Diretora, Instituto Educacional de Maputo</p>
+            <p class="text-slate-500 text-xs mt-1">UI Design</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Depoimento 5 -->
+      <div class="testimonial-card bg-slate-800 rounded-xl p-8 animate-on-scroll" data-category="app">
+        <div class="rating mb-4">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-line"></i>
+        </div>
+        <blockquote class="text-lg mb-6">
+          "O aplicativo de delivery que o Chelton projetou para nós revolucionou nosso negócio. A interface é tão intuitiva que até mesmo clientes mais velhos conseguem fazer pedidos sem dificuldade. Além disso, o design atraente e moderno ajudou a fortalecer nossa marca no mercado local."
+        </blockquote>
+        <div class="flex items-center">
+          <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+            <img src="images/mobile-app.jpg" alt="Miguel Costa" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div>
+            <p class="font-bold">Miguel Costa</p>
+            <p class="text-slate-400 text-sm">Proprietário, Sabores de Maputo</p>
+            <p class="text-slate-500 text-xs mt-1">Aplicativo de Delivery</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Depoimento 6 -->
+      <div class="testimonial-card bg-slate-800 rounded-xl p-8 animate-on-scroll" data-category="website">
+        <div class="rating mb-4">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-half-fill"></i>
+        </div>
+        <blockquote class="text-lg mb-6">
+          "O Chelton desenvolveu um site de e-commerce para nossa loja que superou todas as nossas expectativas. O design é bonito e funcional, e a experiência de compra é fluida e intuitiva. Desde o lançamento do novo site, nossas vendas online aumentaram em mais de 40%."
+        </blockquote>
+        <div class="flex items-center">
+          <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+            <img src="images/websites.jpg" alt="Sofia Tembe" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div>
+            <p class="font-bold">Sofia Tembe</p>
+            <p class="text-slate-400 text-sm">Gerente, ModaMoz</p>
+            <p class="text-slate-500 text-xs mt-1">E-commerce</p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Estatísticas -->
+<section class="py-20 bg-black">
+  <div class="container mx-auto px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+      <div class="p-6 animate-on-scroll">
+        <p class="text-5xl font-bold mb-2">98%</p>
+        <p class="text-slate-400">Taxa de satisfação dos clientes</p>
+      </div>
+      <div class="p-6 animate-on-scroll">
+        <p class="text-5xl font-bold mb-2">45+</p>
+        <p class="text-slate-400">Projetos concluídos</p>
+      </div>
+      <div class="p-6 animate-on-scroll">
+        <p class="text-5xl font-bold mb-2">32</p>
+        <p class="text-slate-400">Clientes recorrentes</p>
+      </div>
+      <div class="p-6 animate-on-scroll">
+        <p class="text-5xl font-bold mb-2">4.9</p>
+        <p class="text-slate-400">Avaliação média</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6 animate-on-scroll">Pronto para Transformar sua Ideia em Realidade?</h2>
+      <p class="text-xl text-slate-300 mb-8 animate-on-scroll">Junte-se aos clientes satisfeitos e vamos criar algo incrível juntos. Entre em contato para discutirmos seu projeto.</p>
+      <a href="index.html#contact" class="inline-block bg-gray-800 hover:bg-gray-700 text-white px-12 py-4 !rounded-button font-bold text-lg tracking-wide transition-colors whitespace-nowrap animate-on-scroll">
+        ENTRE EM CONTATO
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-12 bg-black border-t border-slate-800">
+  <div class="container mx-auto px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <div class="text-2xl font-bold tracking-wider mb-6 md:mb-0">CHELTON</div>
+      <div class="flex space-x-6">
+        <a href="https://www.instagram.com/chelton__m" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-instagram-line text-xl"></i>
+        </a>
+        <a href="https://wa.me/258846148256" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-whatsapp-line text-xl"></i>
+        </a>
+        <a href="https://pinterest.com/pin/1087830622401091418" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-pinterest-line text-xl"></i>
+        </a>
+      </div>
+    </div>
+    <div class="text-center mt-8">
+      <p class="text-slate-500 text-sm">© 2023 Chelton. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Botão de alternância de tema -->
+<div id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro/escuro">
+  <i class="ri-moon-line"></i>
+</div>
+
+<!-- Scripts -->
+<script src="js/lazy-loading.js"></script>
+<script src="js/theme-switcher.js"></script>
+<script src="js/portfolio-filter.js"></script>
+<script src="js/smooth-animations.js"></script>
+<script src="js/mobile-menu.js"></script>
+
+<script>
+  // Script para filtrar depoimentos
+  document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('.testimonial-filter-btn');
+    const testimonials = document.querySelectorAll('.testimonial-card');
+    
+    filterButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        // Remover classe ativa de todos os botões
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // Adicionar classe ativa ao botão clicado
+        this.classList.add('active');
+        
+        const filter = this.getAttribute('data-filter');
+        
+        // Mostrar/ocultar depoimentos com base no filtro
+        testimonials.forEach(testimonial => {
+          if (filter === 'all' || testimonial.getAttribute('data-category') === filter) {
+            testimonial.style.display = 'block';
+            setTimeout(() => {
+              testimonial.style.opacity = '1';
+              testimonial.style.transform = 'translateY(0)';
+            }, 50);
+          } else {
+            testimonial.style.opacity = '0';
+            testimonial.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+              testimonial.style.display = 'none';
+            }, 300);
+          }
+        });
+        
+        // Registrar evento no Google Analytics
+        if (typeof gtag === 'function') {
+          gtag('event', 'filter_testimonials', {
+            'event_category': 'Engagement',
+            'event_label': filter
+          });
+        }
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

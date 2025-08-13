@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chelton - Designer UI/UX | Portfolio Profissional | Matola, Maputo</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Chelton é um designer UI/UX profissional em Matola, Maputo. Especializado em interfaces digitais, aplicativos móveis, websites responsivos e identidade visual. Transforme suas ideias em experiências digitais únicas.">
+<meta name="keywords" content="designer UI/UX, interface design, aplicativos móveis, websites responsivos, identidade visual, Matola, Maputo, Moçambique, design digital, portfolio designer">
+<meta name="author" content="Chelton - Designer UI/UX">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Portuguese">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chelton-portfolio.com/">
+<meta property="og:title" content="Chelton - Designer UI/UX | Portfolio Profissional">
+<meta property="og:description" content="Designer UI/UX especializado em interfaces digitais, aplicativos móveis e websites responsivos em Matola, Maputo.">
+<meta property="og:image" content="https://chelton-portfolio.com/chelton.jpg">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://chelton-portfolio.com/">
+<meta property="twitter:title" content="Chelton - Designer UI/UX | Portfolio Profissional">
+<meta property="twitter:description" content="Designer UI/UX especializado em interfaces digitais, aplicativos móveis e websites responsivos em Matola, Maputo.">
+<meta property="twitter:image" content="https://chelton-portfolio.com/chelton.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+<!-- Preconnect para performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<!-- Substituído CDN por versão local do Tailwind para melhor performance -->
+<link rel="stylesheet" href="tailwind.min.css">
+<link rel="stylesheet" href="css/lazy-loading.css">
+<link rel="stylesheet" href="css/theme-switcher.css">
+<link rel="stylesheet" href="css/mobile-menu.css">
+<link rel="stylesheet" href="css/contact-form.css">
+<!-- Fallback para CDN caso o arquivo local não esteja disponível -->
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          primary: '#333333',
+          secondary: '#1a1a1a'
+        },
+        borderRadius: {
+          'none': '0px',
+          'sm': '4px',
+          DEFAULT: '8px',
+          'md': '12px',
+          'lg': '16px',
+          'xl': '20px',
+          '2xl': '24px',
+          '3xl': '32px',
+          'full': '9999px',
+          'button': '8px'
+        }
+      }
+    }
+  };
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body { 
+  font-family: 'Inter', sans-serif; 
+  background-color: #000000; 
+  scroll-behavior: smooth;
+}
+/* Melhorias de acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* Foco visível para navegação por teclado */
+*:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+.hero-bg {
+background: linear-gradient(135deg, #000000 0%, #111111 50%, #1a1a1a 100%);
+position: relative;
+}
+.hero-bg::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background-image: url('images/hero-bg.jpg');
+background-size: cover;
+background-position: center;
+opacity: 0.3;
+z-index: 1;
+transform: translateZ(0);
+will-change: transform;
+}
+.hero-content {
+position: relative;
+z-index: 2;
+}
+.scroll-indicator {
+animation: bounce 2s infinite;
+}
+@keyframes bounce {
+0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+40% { transform: translateY(-10px); }
+60% { transform: translateY(-5px); }
+}
+.section-transition {
+transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.portfolio-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 2rem;
+}
+@media (max-width: 768px) {
+.portfolio-grid {
+grid-template-columns: repeat(2, 1fr);
+gap: 1rem;
+}
+}
+@media (max-width: 640px) {
+.portfolio-grid {
+grid-template-columns: 1fr;
+}
+}
+.card-hover {
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-hover:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+/* Performance optimizations */
+.parallax-bg {
+transform: translateZ(0);
+will-change: transform;
+}
+.parallax-element {
+transform: translateZ(0);
+will-change: transform;
+}
+/* Loading states */
+.loading {
+opacity: 0.7;
+pointer-events: none;
+}
+/* Print styles */
+@media print {
+.hero-bg::before,
+.parallax-bg,
+.parallax-element {
+display: none !important;
+}
+}
+.parallax-bg {
+transform: translateZ(0);
+will-change: transform;
+}
+.parallax-element {
+transform: translateZ(0);
+will-change: transform;
+}
+
+/* Loading animation */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Performance optimizations */
+.model-section {
+  contain: layout style paint;
+  will-change: transform;
+}
+
+model-viewer {
+  contain: layout style paint;
+  will-change: transform;
+}
+
+/* Optimized loading states */
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+/* Smooth transitions */
+.model-transition {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse {
+    animation: none;
+  }
+  
+  model-viewer {
+    will-change: auto;
+  }
+}
+
+/* Scroll to top button */
+.scroll-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  background: rgba(51, 51, 51, 0.9);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1000;
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+  background: rgba(51, 51, 51, 1);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.scroll-to-top:active {
+  transform: translateY(0);
+}
+
+.scroll-to-top i {
+  color: white;
+  font-size: 1.25rem;
+  transition: transform 0.2s ease;
+}
+
+.scroll-to-top:hover i {
+  transform: translateY(-1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .scroll-to-top {
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .scroll-to-top i {
+    font-size: 1rem;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-to-top {
+    transition: opacity 0.1s ease;
+  }
+  
+  .scroll-to-top:hover {
+    transform: none;
+  }
+  
+  .scroll-to-top:hover i {
+    transform: none;
+  }
+}
+
+/* Otimização de imagens locais */
+.hero-bg::before {
+  background-image: url('images/hero-bg.jpg');
+}
+
+/* Portfolio card backgrounds com imagens locais */
+.portfolio-card-1 {
+  background-image: url('images/mobile-app.jpg');
+}
+
+.portfolio-card-2 {
+  background-image: url('images/ui-design.jpg');
+}
+
+.portfolio-card-3 {
+  background-image: url('images/websites.jpg');
+}
+
+.portfolio-card-4 {
+  background-image: url('images/branding.jpg');
+}
+
+.portfolio-card-5 {
+  background-image: url('images/prototypes.jpg');
+}
+
+.portfolio-card-6 {
+  background-image: url('images/portfolio.jpg');
+}
+
+/* Otimizações adicionais para WebP */
+.webp .portfolio-card-1,
+.webp .portfolio-card-2,
+.webp .portfolio-card-3,
+.webp .portfolio-card-4,
+.webp .portfolio-card-5,
+.webp .portfolio-card-6 {
+  will-change: transform;
+  contain: layout style paint;
+}
+
+/* Loading states para imagens de fundo */
+.portfolio-card-1,
+.portfolio-card-2,
+.portfolio-card-3,
+.portfolio-card-4,
+.portfolio-card-5,
+.portfolio-card-6 {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-card-1::before,
+.portfolio-card-2::before,
+.portfolio-card-3::before,
+.portfolio-card-4::before,
+.portfolio-card-5::before,
+.portfolio-card-6::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, #1a1a1a 25%, transparent 25%), 
+              linear-gradient(-45deg, #1a1a1a 25%, transparent 25%), 
+              linear-gradient(45deg, transparent 75%, #1a1a1a 75%), 
+              linear-gradient(-45deg, transparent 75%, #1a1a1a 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+  opacity: 0.3;
+  z-index: -1;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+  100% { opacity: 0.3; }
+}
+
+/* Remover loading state quando imagem carregar */
+.portfolio-card-1.loaded::before,
+.portfolio-card-2.loaded::before,
+.portfolio-card-3.loaded::before,
+.portfolio-card-4.loaded::before,
+.portfolio-card-5.loaded::before,
+.portfolio-card-6.loaded::before {
+  display: none;
+}
+</style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-sm border-b border-slate-800">
+<div class="w-full px-8 py-6 flex items-center justify-between">
+<div class="text-2xl font-bold tracking-wider">CHELTON</div>
+<nav class="flex items-center space-x-8 mobile-nav">
+<a href="#portfolio" class="text-slate-300 hover:text-white transition-colors font-medium">PROJETOS</a>
+<a href="#contact" class="text-slate-300 hover:text-white transition-colors font-medium">CONTATO</a>
+</nav>
+</div>
+</header>
+<!-- Social Icons -->
+<div class="fixed left-8 top-1/2 transform -translate-y-1/2 z-50 flex flex-col space-y-6">
+<a href="https://www.instagram.com/chelton__m" target="_blank" rel="noopener" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-white transition-colors" onclick="gtag('event', 'social_click', {event_category: 'Social', event_label: 'Instagram', value: 1})">
+<i class="ri-instagram-line"></i>
+</a>
+<a href="https://wa.me/258846148256" target="_blank" rel="noopener" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-white transition-colors" onclick="gtag('event', 'social_click', {event_category: 'Social', event_label: 'WhatsApp', value: 1})">
+<i class="ri-whatsapp-line"></i>
+</a>
+<a href="https://pinterest.com/pin/1087830622401091418" target="_blank" rel="noopener" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-white transition-colors" onclick="gtag('event', 'social_click', {event_category: 'Social', event_label: 'Pinterest', value: 1})">
+<i class="ri-pinterest-line"></i>
+</a>
+</div>
+<!-- Hero Section -->
+<section id="home" class="min-h-screen bg-black relative overflow-hidden">
+<div class="container mx-auto h-screen flex items-center relative z-10">
+<div class="max-w-2xl pl-12">
+<div class="space-y-6 text-left">
+<h3 class="text-2xl font-light">Olá, eu sou</h3>
+<h1 class="text-6xl font-bold tracking-tight">CHELTON</h1>
+<p class="text-3xl font-medium text-slate-300">Designer UI/UX</p>
+</div>
+</div>
+</div>
+<div class="absolute top-0 right-0 max-w-2xl h-full parallax-element">
+<div class="relative w-full h-full">
+<div class="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent z-0"></div>
+<img src="chelton.jpg" alt="Chelton" title="Designer UI/UX" loading="lazy" decoding="async" fetchpriority="high">
+</div>
+</div>
+</section>
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.42/build/spline-viewer.js"></script>
+<spline-viewer loading-anim-type="spinner-small-dark" url="https://prod.spline.design/H1ttnPmcuKFmdBRw/scene.splinecode"></spline-viewer>
+</section>
+<!-- Portfolio Section -->
+<section id="portfolio" class="min-h-screen bg-black py-24 section-transition parallax-bg">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-6xl font-black tracking-tight mb-6">MEU PORTFÓLIO</h2>
+<p class="text-xl text-slate-300 max-w-2xl mx-auto">Crio experiências digitais únicas e intuitivas que conectam marcas aos seus usuários de forma memorável.</p>
+</div>
+<!-- Filtros de portfólio -->
+<div id="portfolio-filters" class="mb-8"></div>
+
+<div class="portfolio-grid mb-16">
+<div class="card-hover bg-slate-700 rounded-xl overflow-hidden portfolio-card animate-on-scroll" data-category="mobile">
+<div class="aspect-[4/3] bg-cover bg-center portfolio-card-1 lazy-background" role="img" aria-label="Aplicativos Móveis - Interfaces intuitivas para iOS e Android" title="Aplicativos Móveis"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Aplicativos Móveis</h3>
+<p class="text-slate-400">Interfaces intuitivas para iOS e Android</p>
+</div>
+</div>
+<div class="card-hover bg-slate-700 rounded-xl overflow-hidden portfolio-card animate-on-scroll" data-category="ui">
+<div class="aspect-[4/3] bg-cover bg-center portfolio-card-2 lazy-background" role="img" aria-label="UI de Design - Sistemas de design consistentes" title="UI de Design"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">UI de Design</h3>
+<p class="text-slate-400">Sistemas de design consistentes</p>
+</div>
+</div>
+<div class="card-hover bg-slate-700 rounded-xl overflow-hidden portfolio-card animate-on-scroll" data-category="web">
+<div class="aspect-[4/3] bg-cover bg-center portfolio-card-3 lazy-background" role="img" aria-label="Sites - Websites responsivos e modernos" title="Sites"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Sites</h3>
+<p class="text-slate-400">Websites responsivos e modernos</p>
+</div>
+</div>
+<div class="card-hover bg-slate-700 rounded-xl overflow-hidden portfolio-card animate-on-scroll" data-category="branding">
+<div class="aspect-[4/3] bg-cover bg-center portfolio-card-4 lazy-background" role="img" aria-label="Identidade Visual - Marcas memoráveis e impactantes" title="Identidade Visual"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Identidade Visual</h3>
+<p class="text-slate-400">Marcas memoráveis e impactantes</p>
+</div>
+</div>
+<div class="card-hover bg-slate-700 rounded-xl overflow-hidden portfolio-card animate-on-scroll" data-category="prototype">
+<div class="aspect-[4/3] bg-cover bg-center portfolio-card-5 lazy-background" role="img" aria-label="Protótipos - Experiências interativas testáveis" title="Protótipos"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Protótipos</h3>
+<p class="text-slate-400">Experiências interativas testáveis</p>
+</div>
+</div>
+<div class="card-hover bg-slate-700 rounded-xl overflow-hidden portfolio-card animate-on-scroll" data-category="portfolio">
+<div class="aspect-[4/3] bg-cover bg-center portfolio-card-6 lazy-background" role="img" aria-label="Portfólios Criativos - Showcases únicos e personalizados" title="Portfólios Criativos"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">Portfólios Criativos</h3>
+<p class="text-slate-400">Showcases únicos e personalizados</p>
+</div>
+</div>
+</div>
+<div class="text-center">
+<a href="projectos.html" data-readdy="true" onclick="gtag('event', 'cta_click', {event_category: 'CTA', event_label: 'Ver Todos os Projetos', value: 1})">
+<button class="bg-gray-800 hover:bg-gray-700 text-white px-12 py-4 !rounded-button font-bold text-lg tracking-wide transition-colors whitespace-nowrap">
+VER TODOS OS PROJETOS
+</button>
+</a>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="min-h-screen bg-black py-24 section-transition parallax-bg">
+<div class="max-w-4xl mx-auto px-8">
+  <!-- Título centralizado -->
+  <div class="text-center mb-16">
+    <h2 class="text-6xl font-black tracking-tight mb-8">ENTRE EM CONTATO</h2>
+    <h3 class="text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto">
+    Sou Chelton, designer UI/UX especializado em criar interfaces digitais que encantam usuários.
+    Desenvolvo aplicativos, sites responsivos e experiências visuais únicas.
+    Trabalho com Figma, Webflow e Adobe XD para transformar ideias em realidade digital.
+    </h3>
+  </div>
+
+  <!-- Informações de contato centralizadas -->
+  <div class="flex justify-center mb-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+      <div>
+        <h3 class="text-lg font-bold mb-3 text-slate-200">Endereço</h3>
+        <p class="text-slate-400">Matola, Maputo - Moçambique</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold mb-3 text-slate-200">E-mail</h3>
+        <p class="text-slate-400">cheltonmahoze7@gmail.com</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold mb-3 text-slate-200">WhatsApp</h3>
+        <p class="text-slate-400">+258 846148256</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Formulário centralizado -->
+  <div class="max-w-2xl mx-auto">
+    <div class="p-8 rounded-2xl">
+      <h3 class="text-2xl font-bold mb-8 text-center">FORMULÁRIO DE CONTATO</h3>
+      <form id="contact-form" class="space-y-6">
+        <div>
+          <label for="name" class="sr-only">Nome</label>
+          <input type="text" id="name" name="name" placeholder="Nome *" required class="w-full bg-slate-700 border-2 border-transparent rounded-lg px-4 py-4 text-white placeholder-slate-400 focus:ring-2 focus:ring-primary focus:outline-none transition-colors" aria-label="Nome completo">
+        </div>
+        <div>
+          <label for="phone" class="sr-only">Telefone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Telefone (opcional)" class="w-full bg-slate-700 border-2 border-transparent rounded-lg px-4 py-4 text-white placeholder-slate-400 focus:ring-2 focus:ring-primary focus:outline-none transition-colors" aria-label="Número de telefone">
+        </div>
+        <div>
+          <label for="email" class="sr-only">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="E-mail *" required class="w-full bg-slate-700 border-2 border-transparent rounded-lg px-4 py-4 text-white placeholder-slate-400 focus:ring-2 focus:ring-primary focus:outline-none transition-colors" aria-label="Endereço de e-mail">
+        </div>
+        <div>
+          <label for="message" class="sr-only">Mensagem</label>
+          <textarea id="message" name="message" placeholder="Mensagem *" rows="5" required class="w-full bg-slate-700 border-2 border-transparent rounded-lg px-4 py-4 text-white placeholder-slate-400 focus:ring-2 focus:ring-primary focus:outline-none resize-none transition-colors" aria-label="Sua mensagem"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-gray-800 hover:bg-gray-700 text-white py-4 !rounded-button font-bold text-lg tracking-wide transition-all duration-300 whitespace-nowrap" aria-label="Enviar mensagem de contato">
+          ENVIAR MENSAGEM
+        </button>
+        <div class="form-feedback mt-4 p-4 rounded-lg text-center hidden"></div>
+      </form>
+    </div>
+  </div>
+</div>
+</section>
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.42/build/spline-viewer.js"></script>
+<spline-viewer url="https://prod.spline.design/xsECJz-WZjqDOQ-3/scene.splinecode"></spline-viewer>
+
+<div class="w-full flex items-center justify-center py-16 bg-black">
+  <div class="text-center">
+    <h3 class="text-2xl font-bold mb-6 text-white">Portfólio em Ação</h3>
+    <video 
+      id="portfolio-video"
+      src="Website-Promo-[remix].mp4" 
+      autoplay 
+      loop 
+      muted 
+      playsinline 
+      class="rounded-9x1 shadow-lg max-w-full max-h-100 bg-black"
+      style="object-fit:cover;"
+      title="Demonstração do trabalho de design UI/UX"
+      aria-label="Vídeo demonstrativo do portfólio de design"
+      loading="lazy"
+      preload="none">
+      Seu navegador não suporta vídeo.
+    </video>
+  </div>
+</div>
+
+<!-- Scroll to Top Button -->
+<button id="scrollToTop" class="scroll-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">
+  <i class="ri-arrow-up-line"></i>
+</button>
+
+<!-- Footer -->
+<footer class="bg-[#111111] py-12 text-center border-t border-slate-800">
+<h3 class="text-xl text-slate-300 font-medium">Obrigado por visitar meu portfólio!</h3>
+</footer>
+<script id="smooth-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+targetElement.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+// Track navigation clicks
+gtag('event', 'navigation_click', {
+event_category: 'Navigation',
+event_label: targetId,
+value: 1
+});
+}
+});
+});
+});
+</script>
+<script id="scroll-indicator">
+document.addEventListener('DOMContentLoaded', function() {
+  const scrollIndicator = document.querySelector('.scroll-indicator');
+  if (scrollIndicator) {
+    scrollIndicator.addEventListener('click', function() {
+      document.querySelector('#portfolio').scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    });
+  }
+});
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E2ELNGXC4B"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-E2ELNGXC4B', {
+page_title: 'Chelton - Designer UI/UX ',
+page_location: window.location.href,
+send_page_view: true
+});
+</script>
+
+<!-- Script de Lazy Loading -->
+<script src="js/lazy-loading.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+emailjs.init("DjHy-Gtg4HgNi6BSp");
+console.log('EmailJS inicializado com sucesso');
+});
+</script>
+<script id="form-handler">
+document.addEventListener('DOMContentLoaded', function() {
+const form = document.querySelector('form');
+if (!form) return;
+
+const submitBtn = form.querySelector('button[type="submit"]');
+if (!submitBtn) return;
+
+const originalBtnText = submitBtn.textContent;
+let isSubmitting = false;
+
+// Função para mostrar feedback
+function showFeedback(message, type = 'success') {
+const feedbackDiv = document.createElement('div');
+feedbackDiv.className = `fixed top-4 right-4 p-4 rounded-lg text-white font-medium z-50 transition-all duration-300 ${
+type === 'success' ? 'bg-green-600' : 'bg-red-600'
+}`;
+feedbackDiv.textContent = message;
+document.body.appendChild(feedbackDiv);
+
+// Track form submission
+if (type === 'success') {
+gtag('event', 'form_submit', {
+event_category: 'Form',
+event_label: 'Contact Form Success',
+value: 1
+});
+} else {
+gtag('event', 'form_error', {
+event_category: 'Form',
+event_label: 'Contact Form Error',
+value: 1
+});
+}
+
+// Remover feedback após 4 segundos
+setTimeout(() => {
+feedbackDiv.style.opacity = '0';
+setTimeout(() => feedbackDiv.remove(), 300);
+}, 4000);
+}
+
+// Função para validar campos
+function validateForm(formData) {
+const errors = [];
+const requiredFields = ['name', 'email', 'message'];
+
+requiredFields.forEach(field => {
+const value = formData.get(field);
+if (!value || value.trim() === '') {
+errors.push(`${field === 'name' ? 'Nome' : field === 'email' ? 'E-mail' : 'Mensagem'} é obrigatório`);
+}
+});
+
+// Validar formato de e-mail
+const email = formData.get('email');
+if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+errors.push('E-mail inválido');
+}
+
+return errors;
+}
+
+// Função para resetar formulário
+function resetForm() {
+const inputs = form.querySelectorAll('input, textarea');
+inputs.forEach(input => {
+input.value = '';
+input.classList.remove('border-green-500', 'border-red-500');
+});
+}
+
+// Função para mostrar estado de loading
+function setLoadingState(loading) {
+isSubmitting = loading;
+submitBtn.disabled = loading;
+submitBtn.textContent = loading ? 'ENVIANDO...' : originalBtnText;
+submitBtn.classList.toggle('opacity-50', loading);
+}
+
+if (form) {
+console.log('Formulário encontrado, configurando eventos...');
+form.addEventListener('submit', async function(e) {
+e.preventDefault();
+console.log('Formulário submetido');
+if (isSubmitting) return;
+
+// Verificar se EmailJS está carregado
+if (typeof emailjs === 'undefined') {
+console.error('EmailJS não está definido');
+showFeedback('Erro: EmailJS não está carregado. Recarregue a página.', 'error');
+return;
+}
+
+console.log('EmailJS está disponível:', emailjs);
+
+const formData = new FormData(this);
+console.log('Dados do formulário:', {
+name: formData.get('name'),
+email: formData.get('email'),
+phone: formData.get('phone'),
+message: formData.get('message')
+});
+
+const errors = validateForm(formData);
+
+if (errors.length > 0) {
+console.log('Erros de validação:', errors);
+showFeedback(errors.join(', '), 'error');
+return;
+}
+
+console.log('Iniciando envio do e-mail...');
+setLoadingState(true);
+
+try {
+console.log('Preparando parâmetros do template...');
+// Configuração do EmailJS
+const templateParams = {
+from_name: formData.get('name'),
+from_email: formData.get('email'),
+from_phone: formData.get('phone') || 'Não informado',
+message: formData.get('message'),
+to_name: 'Chelton',
+reply_to: formData.get('email')
+};
+
+console.log('Parâmetros do template:', templateParams);
+console.log('Tentando enviar e-mail...');
+
+// Enviar e-mail usando EmailJS
+const result = await emailjs.send(
+'service_vv7r3tl',
+'template_kb50h7r',
+templateParams
+);
+
+console.log('Email enviado com sucesso:', result);
+showFeedback('Mensagem enviada com sucesso! Entraremos em contato em breve.', 'success');
+resetForm();
+
+} catch (error) {
+console.error('Erro detalhado ao enviar e-mail:', error);
+console.error('Tipo do erro:', typeof error);
+console.error('Mensagem do erro:', error.message);
+console.error('Stack do erro:', error.stack);
+showFeedback('Erro ao enviar mensagem. Verifique o console para mais detalhes.', 'error');
+} finally {
+console.log('Finalizando envio...');
+setLoadingState(false);
+}
+});
+
+// Validação em tempo real
+const inputs = form.querySelectorAll('input, textarea');
+inputs.forEach(input => {
+input.addEventListener('blur', function() {
+const value = this.value.trim();
+const fieldName = this.name;
+let isValid = true;
+
+if (fieldName === 'email' && value) {
+isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+} else if (['name', 'message'].includes(fieldName)) {
+isValid = value.length > 0;
+}
+
+this.classList.remove('border-green-500', 'border-red-500');
+if (value) {
+this.classList.add(isValid ? 'border-green-500' : 'border-red-500');
+}
+});
+});
+}
+});
+</script>
+<!-- Structured Data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Chelton",
+  "jobTitle": "Designer UI/UX",
+  "description": "Designer UI/UX profissional especializado em interfaces digitais, aplicativos móveis e websites responsivos",
+  "url": "https://chelton-portfolio.com/",
+  "image": "https://chelton-portfolio.com/chelton.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Matola",
+    "addressRegion": "Maputo",
+    "addressCountry": "MZ"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+258846148256",
+    "contactType": "customer service",
+    "email": "cheltonmahoze7@gmail.com"
+  },
+  "sameAs": [
+    "https://www.instagram.com/chelton__m",
+    "https://wa.me/258846148256"
+  ],
+  "knowsAbout": [
+    "UI/UX Design",
+    "Mobile App Design",
+    "Web Design",
+    "Brand Identity",
+    "Prototyping"
+  ]
+}
+</script>
+
+<script id="portfolio-animations">
+document.addEventListener('DOMContentLoaded', function() {
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.style.opacity = '1';
+entry.target.style.transform = 'translateY(0)';
+}
+});
+}, {
+threshold: 0.1,
+rootMargin: '0px 0px -50px 0px'
+});
+const portfolioCards = document.querySelectorAll('.card-hover');
+portfolioCards.forEach((card, index) => {
+card.style.opacity = '0';
+card.style.transform = 'translateY(30px)';
+card.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+observer.observe(card);
+});
+});
+</script>
+<script id="parallax-effect">
+document.addEventListener('DOMContentLoaded', function() {
+let ticking = false;
+let lastScrollY = window.scrollY;
+
+function updateParallax() {
+const scrolled = window.pageYOffset;
+const parallaxElements = document.querySelectorAll('.parallax-element');
+const parallaxBgs = document.querySelectorAll('.parallax-bg');
+
+// Efeito parallax para a imagem do hero
+parallaxElements.forEach(element => {
+const speed = 0.5;
+const yPos = -(scrolled * speed);
+element.style.transform = `translateY(${yPos}px)`;
+});
+
+// Efeito parallax sutil para os fundos das seções
+parallaxBgs.forEach((bg, index) => {
+const speed = 0.1 + (index * 0.05);
+const yPos = -(scrolled * speed);
+bg.style.transform = `translateY(${yPos}px)`;
+});
+
+// Track scroll depth
+const scrollPercent = Math.round((scrolled / (document.documentElement.scrollHeight - window.innerHeight)) * 100);
+if (scrollPercent >= 25 && !window.scroll25Tracked) {
+gtag('event', 'scroll_depth', {event_category: 'Engagement', event_label: '25%', value: 1});
+window.scroll25Tracked = true;
+}
+if (scrollPercent >= 50 && !window.scroll50Tracked) {
+gtag('event', 'scroll_depth', {event_category: 'Engagement', event_label: '50%', value: 1});
+window.scroll50Tracked = true;
+}
+if (scrollPercent >= 75 && !window.scroll75Tracked) {
+gtag('event', 'scroll_depth', {event_category: 'Engagement', event_label: '75%', value: 1});
+window.scroll75Tracked = true;
+}
+if (scrollPercent >= 90 && !window.scroll90Tracked) {
+gtag('event', 'scroll_depth', {event_category: 'Engagement', event_label: '90%', value: 1});
+window.scroll90Tracked = true;
+}
+
+ticking = false;
+}
+
+function requestTick() {
+if (!ticking) {
+requestAnimationFrame(updateParallax);
+ticking = true;
+}
+}
+
+window.addEventListener('scroll', requestTick, { passive: true });
+
+// Inicializar o efeito
+updateParallax();
+
+// Track time on page
+let startTime = Date.now();
+window.addEventListener('beforeunload', function() {
+const timeSpent = Math.round((Date.now() - startTime) / 1000);
+gtag('event', 'time_on_page', {
+event_category: 'Engagement',
+event_label: 'Time Spent',
+value: timeSpent
+});
+});
+});
+</script>
+
+<!-- Scroll to Top Functionality -->
+<script id="scroll-to-top">
+document.addEventListener('DOMContentLoaded', function() {
+  const scrollToTopBtn = document.getElementById('scrollToTop');
+  
+  if (!scrollToTopBtn) return;
+  
+  // Função para mostrar/ocultar o botão baseado no scroll
+  function toggleScrollToTop() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    
+    if (scrollTop > 300) {
+      scrollToTopBtn.classList.add('visible');
+    } else {
+      scrollToTopBtn.classList.remove('visible');
+    }
+  }
+  
+  // Função para scroll suave ao topo
+  function scrollToTop() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+    
+    // Track scroll to top click
+    gtag('event', 'scroll_to_top', {
+      event_category: 'Navigation',
+      event_label: 'Scroll to Top',
+      value: 1
+    });
+  }
+  
+  // Event listeners
+  window.addEventListener('scroll', toggleScrollToTop, { passive: true });
+  scrollToTopBtn.addEventListener('click', scrollToTop);
+  
+  // Suporte para navegação por teclado
+  scrollToTopBtn.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      scrollToTop();
+    }
+  });
+  
+  // Inicializar estado do botão
+  toggleScrollToTop();
+});
+</script>
+
+<!-- WebP Detection and Image Optimization -->
+<script id="webp-detection">
+document.addEventListener('DOMContentLoaded', function() {
+  // Detectar suporte a WebP
+  function supportsWebP() {
+    return new Promise((resolve) => {
+      const webP = new Image();
+      webP.onload = webP.onerror = function () {
+        resolve(webP.height === 2);
+      };
+      webP.src = 'data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACyAgCdASoCAAIALmk0mk0iIiIiIgBoSygABc6WWgAA/veff/0PP8bA//LwYAAA';
+    });
+  }
+
+  // Aplicar classe baseada no suporte a WebP
+  supportsWebP().then(hasWebP => {
+    if (hasWebP) {
+      document.documentElement.classList.add('webp');
+      console.log('WebP suportado - usando imagens otimizadas');
+    } else {
+      document.documentElement.classList.add('no-webp');
+      console.log('WebP não suportado - usando fallback');
+    }
+  });
+
+  // Preload de imagens críticas com formato otimizado
+  const criticalImages = [
+    'chelton.jpg',
+    'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap'
+  ];
+
+  criticalImages.forEach(resource => {
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = resource.includes('.jpg') ? 'image' : 'style';
+    link.href = resource;
+    document.head.appendChild(link);
+  });
+
+  // Detectar carregamento das imagens de fundo
+  const portfolioCards = document.querySelectorAll('.portfolio-card-1, .portfolio-card-2, .portfolio-card-3, .portfolio-card-4, .portfolio-card-5, .portfolio-card-6');
+  
+  portfolioCards.forEach((card, index) => {
+    const img = new Image();
+    const cardClass = card.className.split(' ').find(cls => cls.startsWith('portfolio-card-'));
+    
+    if (cardClass) {
+      // Obter URL da imagem de fundo do CSS
+      const computedStyle = getComputedStyle(card);
+      const backgroundImage = computedStyle.backgroundImage;
+      
+      if (backgroundImage && backgroundImage !== 'none') {
+        // Extrair URL da imagem
+        const url = backgroundImage.replace(/url\(['"]?(.*?)['"]?\)/i, '$1');
+        
+        img.onload = function() {
+          card.classList.add('loaded');
+          console.log(`Imagem ${index + 1} carregada com sucesso`);
+        };
+        
+        img.onerror = function() {
+          console.warn(`Erro ao carregar imagem ${index + 1}`);
+        };
+        
+        img.src = url;
+      }
+    }
+  });
+});
+</script>
+
+<!-- Performance and SEO optimizations -->
+<script>
+// Lazy load images
+document.addEventListener('DOMContentLoaded', function() {
+const images = document.querySelectorAll('img[loading="lazy"]');
+if ('IntersectionObserver' in window) {
+const imageObserver = new IntersectionObserver((entries, observer) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+const img = entry.target;
+img.src = img.src;
+img.classList.remove('lazy');
+imageObserver.unobserve(img);
+}
+});
+});
+images.forEach(img => imageObserver.observe(img));
+}
+
+// Preload critical resources
+const criticalResources = [
+'chelton.jpg',
+'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap'
+];
+
+criticalResources.forEach(resource => {
+const link = document.createElement('link');
+link.rel = 'preload';
+link.as = resource.includes('.jpg') ? 'image' : 'style';
+link.href = resource;
+document.head.appendChild(link);
+});
+});
+</script>
+<!-- Botão de alternância de tema -->
+<div id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro/escuro">
+  <i class="ri-moon-line"></i>
+</div>
+
+<!-- Scripts -->
+<script src="js/lazy-loading.js"></script>
+<script src="js/theme-switcher.js"></script>
+<script src="js/portfolio-filter.js"></script>
+<script src="js/smooth-animations.js"></script>
+<script src="js/mobile-menu.js"></script>
+
+<!-- EmailJS para formulário de contato -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="js/contact-form.js"></script>
+</body>
+</html>

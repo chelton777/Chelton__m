@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto: Aplicativo Móvel - Chelton - Designer UI/UX</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Detalhes do projeto de aplicativo móvel desenvolvido por Chelton, designer UI/UX em Matola, Maputo. Veja o processo de design, desafios e soluções.">
+<meta name="keywords" content="aplicativo móvel, UI/UX, design de interface, portfolio designer, Matola, Maputo, case study">
+<meta name="author" content="Chelton - Designer UI/UX">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chelton-portfolio.com/projeto-app-movel.html">
+<meta property="og:title" content="Projeto: Aplicativo Móvel - Chelton - Designer UI/UX">
+<meta property="og:description" content="Detalhes do projeto de aplicativo móvel desenvolvido por Chelton, designer UI/UX em Matola, Maputo.">
+<meta property="og:image" content="https://chelton-portfolio.com/images/mobile-app.jpg">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://chelton-portfolio.com/projeto-app-movel.html">
+<meta property="twitter:title" content="Projeto: Aplicativo Móvel - Chelton - Designer UI/UX">
+<meta property="twitter:description" content="Detalhes do projeto de aplicativo móvel desenvolvido por Chelton, designer UI/UX em Matola, Maputo.">
+<meta property="twitter:image" content="https://chelton-portfolio.com/images/mobile-app.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+<!-- Styles and Fonts -->
+<link rel="stylesheet" href="tailwind.min.css">
+<link rel="stylesheet" href="css/lazy-loading.css">
+<link rel="stylesheet" href="css/theme-switcher.css">
+<link rel="stylesheet" href="css/mobile-menu.css">
+<!-- Fallback para CDN caso o arquivo local não esteja disponível -->
+<script>
+  if (!document.querySelector('link[href="tailwind.min.css"]').sheet) {
+    const tailwindCDN = document.createElement('script');
+    tailwindCDN.src = "https://cdn.tailwindcss.com/3.4.16";
+    document.head.appendChild(tailwindCDN);
+  }
+</script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#333333',secondary:'#1a1a1a'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+<style>
+body { 
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.project-timeline {
+  position: relative;
+}
+
+.project-timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--border-color);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 40px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.02);
+}
+</style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-sm border-b border-slate-800">
+  <div class="w-full px-8 py-6 flex items-center justify-between">
+    <div class="text-2xl font-bold tracking-wider">CHELTON</div>
+    <nav class="flex items-center space-x-8 mobile-nav">
+      <a href="index.html" class="text-slate-300 hover:text-white transition-colors font-medium">HOME</a>
+      <a href="projectos.html" class="text-slate-300 hover:text-white transition-colors font-medium">PROJETOS</a>
+      <a href="index.html#contact" class="text-slate-300 hover:text-white transition-colors font-medium">CONTATO</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Projeto Hero Section -->
+<section class="min-h-[70vh] bg-black pt-32 pb-16 relative overflow-hidden">
+  <div class="container mx-auto px-8">
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="md:w-1/2 space-y-6 animate-on-scroll">
+        <div class="flex items-center space-x-4 mb-4">
+          <a href="projectos.html" class="text-slate-400 hover:text-white transition-colors">
+            <i class="ri-arrow-left-line"></i> Voltar para projetos
+          </a>
+          <span class="text-slate-600">|</span>
+          <span class="text-slate-400">Aplicativo Móvel</span>
+        </div>
+        <h1 class="text-5xl md:text-6xl font-black tracking-tight">FinanciaMoz</h1>
+        <p class="text-xl text-slate-300">Aplicativo de gestão financeira pessoal para o mercado moçambicano</p>
+        
+        <div class="flex flex-wrap gap-4 mt-6">
+          <span class="px-4 py-2 bg-slate-800 rounded-full text-sm">UI/UX Design</span>
+          <span class="px-4 py-2 bg-slate-800 rounded-full text-sm">Mobile App</span>
+          <span class="px-4 py-2 bg-slate-800 rounded-full text-sm">Figma</span>
+          <span class="px-4 py-2 bg-slate-800 rounded-full text-sm">Protótipo</span>
+        </div>
+      </div>
+      
+      <div class="md:w-1/2 animate-on-scroll">
+        <div class="relative rounded-xl overflow-hidden shadow-2xl">
+          <img src="images/mobile-app.jpg" alt="FinanciaMoz App" class="w-full h-auto" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Visão Geral do Projeto -->
+<section class="py-20 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 animate-on-scroll">Visão Geral do Projeto</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+        <div class="animate-on-scroll">
+          <h3 class="text-2xl font-bold mb-4">O Desafio</h3>
+          <p class="text-slate-300 leading-relaxed">
+            Desenvolver um aplicativo de gestão financeira adaptado às necessidades específicas do mercado moçambicano, 
+            considerando as particularidades econômicas locais, diferentes níveis de literacia financeira e 
+            a necessidade de uma interface intuitiva mesmo para usuários com pouca experiência digital.
+          </p>
+        </div>
+        
+        <div class="animate-on-scroll">
+          <h3 class="text-2xl font-bold mb-4">A Solução</h3>
+          <p class="text-slate-300 leading-relaxed">
+            Criei uma interface minimalista mas poderosa, com foco em visualização clara de dados financeiros, 
+            categorização automática de despesas, e recursos educacionais integrados. O design prioriza a 
+            acessibilidade e a facilidade de uso, com um sistema de navegação simplificado e feedback visual constante.
+          </p>
+        </div>
+      </div>
+      
+      <div class="animate-on-scroll">
+        <h3 class="text-2xl font-bold mb-4">Resultados</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div class="p-6 bg-slate-800 rounded-xl">
+            <p class="text-4xl font-bold mb-2">87%</p>
+            <p class="text-slate-400">Taxa de retenção de usuários após 30 dias</p>
+          </div>
+          <div class="p-6 bg-slate-800 rounded-xl">
+            <p class="text-4xl font-bold mb-2">4.8/5</p>
+            <p class="text-slate-400">Avaliação média na Google Play Store</p>
+          </div>
+          <div class="p-6 bg-slate-800 rounded-xl">
+            <p class="text-4xl font-bold mb-2">+15k</p>
+            <p class="text-slate-400">Downloads nos primeiros 3 meses</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Processo de Design -->
+<section class="py-20 bg-black">
+  <div class="container mx-auto px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 animate-on-scroll">Processo de Design</h2>
+      
+      <div class="project-timeline">
+        <div class="timeline-item animate-on-scroll">
+          <h3 class="text-2xl font-bold mb-4">Pesquisa e Descoberta</h3>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            Realizei entrevistas com 25 potenciais usuários para entender seus hábitos financeiros, 
+            dificuldades e expectativas. Analisei também aplicativos similares e identifiquei oportunidades 
+            de diferenciação no mercado moçambicano.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+            <div class="bg-slate-800 p-6 rounded-xl">
+              <h4 class="font-bold mb-2">Principais Insights</h4>
+              <ul class="list-disc pl-5 text-slate-300 space-y-2">
+                <li>Necessidade de suporte para múltiplas moedas (MZN, USD, ZAR)</li>
+                <li>Preferência por visualizações gráficas simples</li>
+                <li>Importância do modo offline para áreas com conectividade limitada</li>
+              </ul>
+            </div>
+            <div class="bg-slate-800 p-6 rounded-xl">
+              <h4 class="font-bold mb-2">Personas Criadas</h4>
+              <ul class="list-disc pl-5 text-slate-300 space-y-2">
+                <li>Jovem profissional urbano</li>
+                <li>Pequeno empreendedor</li>
+                <li>Estudante universitário</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="timeline-item animate-on-scroll">
+          <h3 class="text-2xl font-bold mb-4">Wireframes e Arquitetura</h3>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            Desenvolvi wireframes de baixa fidelidade para testar diferentes fluxos de navegação e 
+            estruturas de informação. Após testes com usuários, refinei a arquitetura para priorizar 
+            as tarefas mais frequentes e simplificar a jornada do usuário.
+          </p>
+          <div class="project-gallery mt-8">
+            <div class="gallery-item bg-slate-800 p-4">
+              <img src="images/mobile-app.jpg" alt="Wireframe da tela inicial" class="w-full h-auto rounded-lg" loading="lazy">
+              <p class="text-center mt-2 text-sm text-slate-400">Wireframe da tela inicial</p>
+            </div>
+            <div class="gallery-item bg-slate-800 p-4">
+              <img src="images/mobile-app.jpg" alt="Mapa de fluxo do usuário" class="w-full h-auto rounded-lg" loading="lazy">
+              <p class="text-center mt-2 text-sm text-slate-400">Mapa de fluxo do usuário</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="timeline-item animate-on-scroll">
+          <h3 class="text-2xl font-bold mb-4">Design Visual e Protótipo</h3>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            Criei um sistema de design completo com paleta de cores, tipografia e componentes reutilizáveis. 
+            O protótipo interativo de alta fidelidade foi desenvolvido no Figma e testado com usuários reais 
+            para validar a usabilidade e identificar pontos de melhoria.
+          </p>
+          <div class="project-gallery mt-8">
+            <div class="gallery-item bg-slate-800 p-4">
+              <img src="images/mobile-app.jpg" alt="Tela de dashboard" class="w-full h-auto rounded-lg" loading="lazy">
+              <p class="text-center mt-2 text-sm text-slate-400">Tela de dashboard</p>
+            </div>
+            <div class="gallery-item bg-slate-800 p-4">
+              <img src="images/mobile-app.jpg" alt="Tela de categorias de despesas" class="w-full h-auto rounded-lg" loading="lazy">
+              <p class="text-center mt-2 text-sm text-slate-400">Tela de categorias de despesas</p>
+            </div>
+            <div class="gallery-item bg-slate-800 p-4">
+              <img src="images/mobile-app.jpg" alt="Tela de relatórios" class="w-full h-auto rounded-lg" loading="lazy">
+              <p class="text-center mt-2 text-sm text-slate-400">Tela de relatórios</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="timeline-item animate-on-scroll">
+          <h3 class="text-2xl font-bold mb-4">Testes e Iterações</h3>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            Realizei testes de usabilidade com 12 participantes representando diferentes perfis de usuários. 
+            Com base nos resultados, implementei várias melhorias, incluindo simplificação do processo de 
+            registro de despesas e aprimoramento da visualização de relatórios.
+          </p>
+          <div class="bg-slate-800 p-6 rounded-xl mt-8">
+            <h4 class="font-bold mb-2">Principais Melhorias Implementadas</h4>
+            <ul class="list-disc pl-5 text-slate-300 space-y-2">
+              <li>Adição de entrada rápida de despesas na tela inicial</li>
+              <li>Redesenho dos gráficos para maior clareza visual</li>
+              <li>Implementação de modo noturno para reduzir fadiga visual</li>
+              <li>Otimização do fluxo de categorização de transações</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimento do Cliente -->
+<section class="py-20 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <i class="ri-double-quotes-l text-6xl text-slate-600 mb-6 block"></i>
+      <blockquote class="text-2xl font-light italic mb-8 animate-on-scroll">
+        "O trabalho do Chelton no FinanciaMoz foi excepcional. Ele não apenas entendeu perfeitamente nossas necessidades, 
+        mas também trouxe insights valiosos que melhoraram significativamente a experiência do usuário. O resultado 
+        foi um aplicativo que nossos clientes adoram usar diariamente."
+      </blockquote>
+      <div class="flex items-center justify-center animate-on-scroll">
+        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+          <img src="images/mobile-app.jpg" alt="João Silva" class="w-full h-full object-cover" loading="lazy">
+        </div>
+        <div class="text-left">
+          <p class="font-bold">João Silva</p>
+          <p class="text-slate-400">CEO, FinanciaMoz</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Próximos Projetos -->
+<section class="py-20 bg-black">
+  <div class="container mx-auto px-8">
+    <h2 class="text-4xl font-bold mb-12 text-center animate-on-scroll">Outros Projetos</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <a href="#" class="card-hover bg-slate-700 rounded-xl overflow-hidden animate-on-scroll">
+        <div class="aspect-[4/3] bg-cover bg-center lazy-background" style="background-image: url('images/ui-design.jpg');"></div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-2">UI de Design</h3>
+          <p class="text-slate-400">Sistema de design para plataforma educacional</p>
+        </div>
+      </a>
+      
+      <a href="#" class="card-hover bg-slate-700 rounded-xl overflow-hidden animate-on-scroll">
+        <div class="aspect-[4/3] bg-cover bg-center lazy-background" style="background-image: url('images/websites.jpg');"></div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-2">Website Responsivo</h3>
+          <p class="text-slate-400">Site institucional para empresa de tecnologia</p>
+        </div>
+      </a>
+      
+      <a href="#" class="card-hover bg-slate-700 rounded-xl overflow-hidden animate-on-scroll">
+        <div class="aspect-[4/3] bg-cover bg-center lazy-background" style="background-image: url('images/branding.jpg');"></div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-2">Identidade Visual</h3>
+          <p class="text-slate-400">Branding completo para startup</p>
+        </div>
+      </a>
+    </div>
+    
+    <div class="text-center mt-12">
+      <a href="projectos.html" class="inline-block bg-gray-800 hover:bg-gray-700 text-white px-12 py-4 !rounded-button font-bold text-lg tracking-wide transition-colors whitespace-nowrap animate-on-scroll">
+        VER TODOS OS PROJETOS
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6 animate-on-scroll">Vamos Trabalhar Juntos?</h2>
+      <p class="text-xl text-slate-300 mb-8 animate-on-scroll">Estou disponível para novos projetos e colaborações. Entre em contato para discutirmos como posso ajudar a transformar suas ideias em realidade.</p>
+      <a href="index.html#contact" class="inline-block bg-gray-800 hover:bg-gray-700 text-white px-12 py-4 !rounded-button font-bold text-lg tracking-wide transition-colors whitespace-nowrap animate-on-scroll">
+        ENTRE EM CONTATO
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-12 bg-black border-t border-slate-800">
+  <div class="container mx-auto px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <div class="text-2xl font-bold tracking-wider mb-6 md:mb-0">CHELTON</div>
+      <div class="flex space-x-6">
+        <a href="https://www.instagram.com/chelton__m" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-instagram-line text-xl"></i>
+        </a>
+        <a href="https://wa.me/258846148256" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-whatsapp-line text-xl"></i>
+        </a>
+        <a href="https://pinterest.com/pin/1087830622401091418" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-pinterest-line text-xl"></i>
+        </a>
+      </div>
+    </div>
+    <div class="text-center mt-8">
+      <p class="text-slate-500 text-sm">© 2023 Chelton. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Botão de alternância de tema -->
+<div id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro/escuro">
+  <i class="ri-moon-line"></i>
+</div>
+
+<!-- Scripts -->
+<script src="js/lazy-loading.js"></script>
+<script src="js/theme-switcher.js"></script>
+<script src="js/portfolio-filter.js"></script>
+<script src="js/smooth-animations.js"></script>
+<script src="js/mobile-menu.js"></script>
+
+</body>
+</html>

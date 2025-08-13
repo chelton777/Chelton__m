@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carreira - Chelton - Designer UI/UX</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Conheça a trajetória profissional de Chelton, designer UI/UX especializado em Matola, Maputo. Experiências, formação e evolução na área de design digital.">
+<meta name="keywords" content="carreira, experiência profissional, UI/UX, design de interface, portfolio designer, Matola, Maputo, currículo">
+<meta name="author" content="Chelton - Designer UI/UX">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chelton-portfolio.com/carreira.html">
+<meta property="og:title" content="Carreira - Chelton - Designer UI/UX">
+<meta property="og:description" content="Conheça a trajetória profissional de Chelton, designer UI/UX especializado em Matola, Maputo.">
+<meta property="og:image" content="https://chelton-portfolio.com/images/career-cover.jpg">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://chelton-portfolio.com/carreira.html">
+<meta property="twitter:title" content="Carreira - Chelton - Designer UI/UX">
+<meta property="twitter:description" content="Conheça a trajetória profissional de Chelton, designer UI/UX especializado em Matola, Maputo.">
+<meta property="twitter:image" content="https://chelton-portfolio.com/images/career-cover.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+<!-- Styles and Fonts -->
+<link rel="stylesheet" href="tailwind.min.css">
+<link rel="stylesheet" href="css/lazy-loading.css">
+<link rel="stylesheet" href="css/theme-switcher.css">
+<link rel="stylesheet" href="css/mobile-menu.css">
+<!-- Fallback para CDN caso o arquivo local não esteja disponível -->
+<script>
+  if (!document.querySelector('link[href="tailwind.min.css"]').sheet) {
+    const tailwindCDN = document.createElement('script');
+    tailwindCDN.src = "https://cdn.tailwindcss.com/3.4.16";
+    document.head.appendChild(tailwindCDN);
+  }
+</script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#333333',secondary:'#1a1a1a'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+<style>
+body { 
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.timeline {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  margin-left: -1px;
+  background-color: var(--border-color);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 80px;
+  display: flex;
+}
+
+.timeline-item:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.timeline-content {
+  width: 45%;
+  padding: 0 20px;
+  position: relative;
+}
+
+.timeline-date {
+  position: absolute;
+  top: 0;
+  width: 120px;
+  padding: 8px 16px;
+  background-color: var(--accent-color);
+  color: var(--bg-color);
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 600;
+  z-index: 10;
+}
+
+.timeline-item:nth-child(odd) .timeline-date {
+  left: -60px;
+}
+
+.timeline-item:nth-child(even) .timeline-date {
+  right: -60px;
+}
+
+.timeline-marker {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 24px;
+  height: 24px;
+  margin-left: -12px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  z-index: 10;
+}
+
+.timeline-marker::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  bottom: 0;
+  width: 20px;
+  height: 2px;
+  margin-top: -1px;
+  background-color: var(--border-color);
+}
+
+.timeline-item:nth-child(odd) .timeline-marker::before {
+  left: 24px;
+  right: auto;
+}
+
+.timeline-card {
+  background-color: var(--card-bg-color);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  font-size: 0.875rem;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 30px;
+  }
+  
+  .timeline-item {
+    flex-direction: row !important;
+  }
+  
+  .timeline-content {
+    width: calc(100% - 60px);
+    margin-left: 60px;
+  }
+  
+  .timeline-marker {
+    left: 30px;
+    margin-left: -12px;
+  }
+  
+  .timeline-date {
+    position: relative;
+    top: -10px;
+    left: 0 !important;
+    right: auto !important;
+    margin-bottom: 15px;
+    display: inline-block;
+  }
+  
+  .timeline-marker::before {
+    display: none;
+  }
+}
+</style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-sm border-b border-slate-800">
+  <div class="w-full px-8 py-6 flex items-center justify-between">
+    <div class="text-2xl font-bold tracking-wider">CHELTON</div>
+    <nav class="flex items-center space-x-8 mobile-nav">
+      <a href="index.html" class="text-slate-300 hover:text-white transition-colors font-medium">HOME</a>
+      <a href="projectos.html" class="text-slate-300 hover:text-white transition-colors font-medium">PROJETOS</a>
+      <a href="blog.html" class="text-slate-300 hover:text-white transition-colors font-medium">BLOG</a>
+      <a href="index.html#contact" class="text-slate-300 hover:text-white transition-colors font-medium">CONTATO</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="min-h-[50vh] bg-black pt-32 pb-16 relative overflow-hidden">
+  <div class="container mx-auto px-8 text-center">
+    <h1 class="text-5xl md:text-6xl font-black tracking-tight mb-6 animate-on-scroll">Minha Trajetória</h1>
+    <p class="text-xl text-slate-300 max-w-3xl mx-auto animate-on-scroll">Conheça minha jornada profissional, experiências e evolução como designer UI/UX ao longo dos anos.</p>
+    <div class="mt-12">
+      <a href="#" class="inline-block bg-gray-800 hover:bg-gray-700 text-white px-8 py-3 !rounded-button font-medium text-lg tracking-wide transition-colors whitespace-nowrap animate-on-scroll" id="download-cv">
+        <i class="ri-download-line mr-2"></i> Baixar Currículo
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Resumo Profissional -->
+<section class="py-16 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-8 animate-on-scroll">Resumo Profissional</h2>
+      <div class="bg-slate-800 rounded-xl p-8 animate-on-scroll">
+        <p class="text-lg text-slate-300 leading-relaxed mb-6">
+          Designer UI/UX com mais de 6 anos de experiência, especializado em criar interfaces intuitivas e experiências digitais memoráveis. Combinando habilidades técnicas com uma forte compreensão de princípios de design centrado no usuário, tenho ajudado empresas a transformar suas ideias em produtos digitais de sucesso.
+        </p>
+        <p class="text-lg text-slate-300 leading-relaxed">
+          Minha abordagem é baseada em pesquisa, prototipagem iterativa e testes com usuários reais, garantindo que cada solução não apenas pareça boa, mas também funcione excepcionalmente bem para seu público-alvo. Tenho experiência em diversos setores, incluindo fintech, e-commerce, educação e aplicativos móveis.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Linha do Tempo -->
+<section class="py-20 bg-black">
+  <div class="container mx-auto px-8">
+    <h2 class="text-3xl font-bold mb-16 text-center animate-on-scroll">Linha do Tempo Profissional</h2>
+    
+    <div class="timeline">
+      <!-- Item 1 -->
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2023 - Atual</div>
+          <div class="timeline-card">
+            <h3 class="text-xl font-bold mb-2">Lead UI/UX Designer</h3>
+            <p class="text-slate-400 mb-4">TechMoz, Maputo</p>
+            <p class="text-slate-300 mb-6">
+              Lidero uma equipe de designers na criação de interfaces e experiências para produtos digitais inovadores. Responsável pela definição de diretrizes de design, mentoria da equipe e colaboração direta com stakeholders para alinhar objetivos de negócio com necessidades dos usuários.
+            </p>
+            <div class="mb-4">
+              <h4 class="font-bold mb-2">Principais Realizações:</h4>
+              <ul class="list-disc pl-5 text-slate-300 space-y-2">
+                <li>Redesenhei o aplicativo principal da empresa, resultando em um aumento de 35% na retenção de usuários</li>
+                <li>Implementei um sistema de design unificado que reduziu o tempo de desenvolvimento em 40%</li>
+                <li>Estabeleci um processo de design centrado no usuário com pesquisas e testes regulares</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold mb-2">Habilidades:</h4>
+              <div>
+                <span class="skill-badge">Liderança de Equipe</span>
+                <span class="skill-badge">Design Systems</span>
+                <span class="skill-badge">Pesquisa com Usuários</span>
+                <span class="skill-badge">Figma</span>
+                <span class="skill-badge">Prototyping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Item 2 -->
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2020 - 2023</div>
+          <div class="timeline-card">
+            <h3 class="text-xl font-bold mb-2">Senior UI/UX Designer</h3>
+            <p class="text-slate-400 mb-4">FinanciaMoz, Maputo</p>
+            <p class="text-slate-300 mb-6">
+              Responsável pelo design de interfaces e experiências para aplicativos financeiros, focando em usabilidade, acessibilidade e conversão. Trabalhei diretamente com equipes de produto e desenvolvimento para implementar soluções centradas no usuário.
+            </p>
+            <div class="mb-4">
+              <h4 class="font-bold mb-2">Principais Realizações:</h4>
+              <ul class="list-disc pl-5 text-slate-300 space-y-2">
+                <li>Projetei o aplicativo móvel de gestão financeira que alcançou 15.000+ downloads nos primeiros 3 meses</li>
+                <li>Otimizei o fluxo de onboarding, aumentando a taxa de conclusão em 28%</li>
+                <li>Conduzi pesquisas com usuários que resultaram em melhorias significativas na experiência do produto</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold mb-2">Habilidades:</h4>
+              <div>
+                <span class="skill-badge">UI Design</span>
+                <span class="skill-badge">UX Research</span>
+                <span class="skill-badge">Wireframing</span>
+                <span class="skill-badge">Adobe XD</span>
+                <span class="skill-badge">Sketch</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Item 3 -->
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2018 - 2020</div>
+          <div class="timeline-card">
+            <h3 class="text-xl font-bold mb-2">UI Designer</h3>
+            <p class="text-slate-400 mb-4">Agência Digital Criativa, Matola</p>
+            <p class="text-slate-300 mb-6">
+              Trabalhei em diversos projetos de design de interfaces para websites e aplicativos móveis. Colaborei com uma equipe multidisciplinar para criar soluções visuais atraentes e funcionais para clientes de diferentes setores.
+            </p>
+            <div class="mb-4">
+              <h4 class="font-bold mb-2">Principais Realizações:</h4>
+              <ul class="list-disc pl-5 text-slate-300 space-y-2">
+                <li>Desenvolvi identidades visuais e interfaces para mais de 20 projetos de clientes</li>
+                <li>Criei um sistema de componentes reutilizáveis que aumentou a eficiência da equipe</li>
+                <li>Recebi reconhecimento por design inovador em um concurso local de design</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold mb-2">Habilidades:</h4>
+              <div>
+                <span class="skill-badge">Web Design</span>
+                <span class="skill-badge">Mobile Design</span>
+                <span class="skill-badge">Adobe Photoshop</span>
+                <span class="skill-badge">Illustrator</span>
+                <span class="skill-badge">HTML/CSS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Item 4 -->
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2017 - 2018</div>
+          <div class="timeline-card">
+            <h3 class="text-xl font-bold mb-2">Designer Gráfico Jr.</h3>
+            <p class="text-slate-400 mb-4">Estúdio de Design, Maputo</p>
+            <p class="text-slate-300 mb-6">
+              Iniciei minha carreira criando materiais gráficos para impressão e digital, incluindo logotipos, folhetos, banners e posts para redes sociais. Esta experiência me proporcionou uma base sólida em princípios de design visual.
+            </p>
+            <div class="mb-4">
+              <h4 class="font-bold mb-2">Principais Realizações:</h4>
+              <ul class="list-disc pl-5 text-slate-300 space-y-2">
+                <li>Desenvolvi identidades visuais completas para pequenas empresas locais</li>
+                <li>Criei campanhas de mídia social que aumentaram o engajamento dos clientes</li>
+                <li>Aprendi rapidamente novas ferramentas e técnicas de design</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold mb-2">Habilidades:</h4>
+              <div>
+                <span class="skill-badge">Design Gráfico</span>
+                <span class="skill-badge">Branding</span>
+                <span class="skill-badge">Social Media</span>
+                <span class="skill-badge">Adobe Creative Suite</span>
+                <span class="skill-badge">Typography</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Formação Acadêmica -->
+<section class="py-20 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-12 animate-on-scroll">Formação Acadêmica</h2>
+      
+      <div class="space-y-8">
+        <div class="bg-slate-800 rounded-xl p-8 animate-on-scroll">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-xl font-bold">Bacharelado em Design Digital</h3>
+            <span class="text-slate-400">2014 - 2017</span>
+          </div>
+          <p class="text-slate-300">Universidade Eduardo Mondlane, Maputo</p>
+          <p class="text-slate-400 mt-4">Formação em princípios de design, teoria da cor, tipografia, design de interfaces e experiência do usuário. Projeto de conclusão focado em acessibilidade digital.</p>
+        </div>
+        
+        <div class="bg-slate-800 rounded-xl p-8 animate-on-scroll">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-xl font-bold">Certificação em UX Design</h3>
+            <span class="text-slate-400">2019</span>
+          </div>
+          <p class="text-slate-300">Google UX Design Professional Certificate</p>
+          <p class="text-slate-400 mt-4">Programa intensivo focado em metodologias de design centrado no usuário, pesquisa, prototipagem e testes de usabilidade.</p>
+        </div>
+        
+        <div class="bg-slate-800 rounded-xl p-8 animate-on-scroll">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-xl font-bold">Especialização em Design Systems</h3>
+            <span class="text-slate-400">2021</span>
+          </div>
+          <p class="text-slate-300">DesignLab</p>
+          <p class="text-slate-400 mt-4">Curso avançado sobre criação e implementação de sistemas de design escaláveis para produtos digitais.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Habilidades -->
+<section class="py-20 bg-black">
+  <div class="container mx-auto px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-12 animate-on-scroll">Habilidades</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="animate-on-scroll">
+          <h3 class="text-xl font-bold mb-6">Design</h3>
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>UI Design</span>
+                <span>95%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>UX Design</span>
+                <span>90%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Design Systems</span>
+                <span>85%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Responsive Design</span>
+                <span>90%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Branding</span>
+                <span>80%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="animate-on-scroll">
+          <h3 class="text-xl font-bold mb-6">Ferramentas</h3>
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Figma</span>
+                <span>95%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Adobe XD</span>
+                <span>90%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Sketch</span>
+                <span>85%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Adobe Photoshop</span>
+                <span>80%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 80%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span>Adobe Illustrator</span>
+                <span>75%</span>
+              </div>
+              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-500 rounded-full" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-12 animate-on-scroll">
+        <h3 class="text-xl font-bold mb-6">Outras Habilidades</h3>
+        <div class="flex flex-wrap gap-3">
+          <span class="skill-badge">HTML/CSS</span>
+          <span class="skill-badge">JavaScript Básico</span>
+          <span class="skill-badge">Pesquisa com Usuários</span>
+          <span class="skill-badge">Testes de Usabilidade</span>
+          <span class="skill-badge">Prototipagem</span>
+          <span class="skill-badge">Wireframing</span>
+          <span class="skill-badge">Design Thinking</span>
+          <span class="skill-badge">Acessibilidade</span>
+          <span class="skill-badge">Gestão de Projetos</span>
+          <span class="skill-badge">Liderança de Equipe</span>
+          <span class="skill-badge">Apresentações</span>
+          <span class="skill-badge">Inglês Fluente</span>
+          <span class="skill-badge">Português Nativo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-slate-900">
+  <div class="container mx-auto px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6 animate-on-scroll">Vamos Trabalhar Juntos?</h2>
+      <p class="text-xl text-slate-300 mb-8 animate-on-scroll">Estou disponível para novos projetos e colaborações. Entre em contato para discutirmos como posso ajudar a transformar suas ideias em realidade.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4 animate-on-scroll">
+        <a href="index.html#contact" class="inline-block bg-gray-800 hover:bg-gray-700 text-white px-8 py-3 !rounded-button font-medium text-lg tracking-wide transition-colors whitespace-nowrap">
+          ENTRE EM CONTATO
+        </a>
+        <a href="#" class="inline-block bg-transparent border border-gray-700 hover:border-gray-600 text-white px-8 py-3 !rounded-button font-medium text-lg tracking-wide transition-colors whitespace-nowrap" id="download-cv-bottom">
+          <i class="ri-download-line mr-2"></i> BAIXAR CURRÍCULO
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-12 bg-black border-t border-slate-800">
+  <div class="container mx-auto px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <div class="text-2xl font-bold tracking-wider mb-6 md:mb-0">CHELTON</div>
+      <div class="flex space-x-6">
+        <a href="https://www.instagram.com/chelton__m" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-instagram-line text-xl"></i>
+        </a>
+        <a href="https://wa.me/258846148256" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-whatsapp-line text-xl"></i>
+        </a>
+        <a href="https://pinterest.com/pin/1087830622401091418" target="_blank" rel="noopener" class="text-slate-400 hover:text-white transition-colors">
+          <i class="ri-pinterest-line text-xl"></i>
+        </a>
+      </div>
+    </div>
+    <div class="text-center mt-8">
+      <p class="text-slate-500 text-sm">© 2023 Chelton. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Botão de alternância de tema -->
+<div id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro/escuro">
+  <i class="ri-moon-line"></i>
+</div>
+
+<!-- Scripts -->
+<script src="js/lazy-loading.js"></script>
+<script src="js/theme-switcher.js"></script>
+<script src="js/smooth-animations.js"></script>
+<script src="js/mobile-menu.js"></script>
+
+<script>
+  // Script para download do currículo
+  document.addEventListener('DOMContentLoaded', function() {
+    const downloadButtons = document.querySelectorAll('#download-cv, #download-cv-bottom');
+    
+    downloadButtons.forEach(button => {
+      button.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        // Criar um link para o arquivo PDF do currículo
+        const link = document.createElement('a');
+        link.href = 'docs/curriculo-chelton.pdf'; // Caminho para o arquivo PDF
+        link.download = 'Curriculo-Chelton-Designer-UIUX.pdf'; // Nome do arquivo para download
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        
+        // Registrar evento no Google Analytics
+        if (typeof gtag === 'function') {
+          gtag('event', 'download_cv', {
+            'event_category': 'Engagement',
+            'event_label': 'CV Download'
+          });
+        }
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
